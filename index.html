@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador Numérico</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Validador Numérico</h1>
+        <p>Por favor, insira dois números. O segundo número (Campo B) deve ser maior que o primeiro (Campo A).</p>
+        
+        <form id="meu-formulario">
+            <div class="form-campo">
+                <label for="campoA">Campo A:</label>
+                <input type="number" id="campoA" required placeholder="Digite o primeiro número">
+            </div>
+            <div class="form-campo">
+                <label for="campoB">Campo B:</label>
+                <input type="number" id="campoB" required placeholder="Digite o segundo número">
+            </div>
+            <button type="submit">Validar</button>
+        </form>
+        
+        <p class="mensagem-feedback"></p>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
